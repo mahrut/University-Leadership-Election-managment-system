@@ -98,11 +98,16 @@ const styles = `
 `;
 
 function Screening() {
+  const API_URL =
+  process.env.REACT_APP_API_URL || "http://localhost:5000";
   const toViewableUrl = (value) => {
     if (!value) return null;
     if (typeof value === "string" && value.startsWith("data:")) return value;
-    return `http://localhost:5000/uploads/${encodeURIComponent(value)}`;
+    // return `http://localhost:5000/uploads/${encodeURIComponent(value)}`;
+
+return `${API_URL}/uploads/${encodeURIComponent(value)}`;
   };
+  
 
   const handleDownload = async (base64OrUrl, defaultFileName) => {
     if (!base64OrUrl) return;
