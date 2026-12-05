@@ -260,7 +260,7 @@
 // export default VoterDashboard;
 
 
-
+/* eslint-disable no-unused-vars */
 import { useEffect, useState } from "react";
 import { useLocation } from "react-router-dom";
 import axios from "../api/axios";

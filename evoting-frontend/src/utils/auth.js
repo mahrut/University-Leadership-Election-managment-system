@@ -46,10 +46,20 @@ export const getUserFromToken = () => {
   }
 };
 
-export default {
+// export default {
+//   setToken,
+//   getToken,
+//   removeToken,
+//   isLoggedIn,
+//   getUserFromToken,
+// };
+
+const auth = {
   setToken,
   getToken,
   removeToken,
   isLoggedIn,
   getUserFromToken,
 };
+
+export default auth;
